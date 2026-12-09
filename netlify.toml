@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Netlify detects Next.js automatically and uses its official Next.js runtime.
+# Optional env vars (Site settings → Environment variables):
+#   COBALT_API_URL  – URL of a Cobalt instance for more reliable Instagram extraction
+#   COBALT_API_KEY  – its API key, if that instance needs one
